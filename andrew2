@@ -1,0 +1,4 @@
+npx trove-os setup
+npx trove-os search "that API design doc from last week"
+claude mcp add trove -- npx trove-os mcp
+"find my Figma mockups for the landing page"
