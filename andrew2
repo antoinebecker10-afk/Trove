@@ -1,0 +1,2 @@
+npx trove-os setup
+npx trove-os search "that API design doc from last week"
